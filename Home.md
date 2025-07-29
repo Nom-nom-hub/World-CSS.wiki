@@ -6,33 +6,13 @@ Welcome to the World.CSS documentation wiki! This wiki provides detailed informa
 
 ### Getting Started
 - [Installation Guide](Installation-Guide)
-- [Quick Start Tutorial](Quick-Start-Tutorial)
-- [Configuration Options](Configuration-Options)
-- [API Setup](API-Setup)
+- [Quick Start](Quick-Start)
 
-### Usage
-- [Basic Integration](Basic-Integration)
-- [Advanced Customization](Advanced-Customization)
-- [Phase Configuration](Phase-Configuration)
-- [Weather Integration](Weather-Integration)
-
-### Development
-- [Architecture Overview](Architecture-Overview)
-- [API Reference](API-Reference)
-- [CSS Custom Properties](CSS-Custom-Properties)
-- [JavaScript API](JavaScript-API)
+### Usage & Configuration
+- [Configuration](Configuration)
 
 ### Troubleshooting
 - [Common Issues](Common-Issues)
-- [Debug Mode](Debug-Mode)
-- [Performance Optimization](Performance-Optimization)
-- [Browser Compatibility](Browser-Compatibility)
-
-### Contributing
-- [Contributing Guidelines](Contributing-Guidelines)
-- [Development Setup](Development-Setup)
-- [Code Style Guide](Code-Style-Guide)
-- [Testing Guide](Testing-Guide)
 
 ## 🚀 Quick Links
 
